@@ -173,9 +173,9 @@ Add current screenshots of these pages:
 👩‍💻 Author
 Harshada Mali
 🎓 Integrated MCA Student | 📊 Data Analytics & Business Intelligence
-
 🔗 https://www.linkedin.com/in/harshada-mali-0318642a1/
 🔗https://github.com/harshadamali14-rgb
+
 📄 License
 Choose and add a license before making the repository public. Do not
 imply that third-party datasets or source material are covered by a
